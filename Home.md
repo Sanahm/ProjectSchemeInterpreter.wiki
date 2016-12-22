@@ -4,7 +4,7 @@ This project was about building in the programming language C **an interpreter f
 Scheme is a functional programming language derived from the programming language Lisp.
 For more informations see the following link [[https://en.wikipedia.org/wiki/Scheme_(programming_language)]] and [[http://www.schemers.org/Documents/Standards/R5RS/HTML/]] that deeply describes the Scheme programming language.
 
-> Note that there is no programming norms for this language but just a standard and because of that you will find many Scheme interpreters with some differents between them.
+> Note that there is no programming norms for this language but just a standard and because of that you will find many Scheme interpreters with some differences between them.
 
 # How to get the code?
 The program runs well on linux system and on window with Mingw( minimalist unix package for window)
